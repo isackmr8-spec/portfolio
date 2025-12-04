@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Measurements used in css px, cm, rem, vh, %, vw */
+
+body{
+    background-color: #632626;
+    font-family: Arial, sans-serif;
+    color: #edc2c2;
+    overflow-x: hidden;
+    width: 100%;
+    height: 100vh;
+    cursor: default;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin: 10px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    transition:  0.3s ease;
+}
+nav a:hover{
+    color: #edc2c2
+}
+
+.active{
+    color:yellow;
+}
